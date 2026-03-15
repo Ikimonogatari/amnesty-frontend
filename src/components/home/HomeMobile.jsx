@@ -119,7 +119,7 @@ export default function HomeMobile() {
       <div className="h-full p-1">
         <div className="max-h-[200px] h-full flex gap-3">
           <SectionTitle
-            title="ᠰᠡᢉᠦᠯ ᠦ᠋ᠨ ᠦᠶ᠎ᠡ ᠶ᠋ᠢᠨ ᢈᠦᠮᠦᠨ ᠦ᠋ ᠡᠷᢈᠡ ᠶ᠋ᠢᠨ ᠲᠠᠯᠠᠭᠠᠷᢈᠢ ᠮᠡᠳᠡᢉᠡ"
+            title="ᠰᠡᢉᠦᠯ ᠦᠨ ᠦᠶᠡ ᠢᠶᠨ ᠬᠦᠮᠤᠨ ᠦ ᠡᠷᠬᠡ ᠢᠶᠨ ᠲᠠᠯᠠᠭᠠᠷᠬᠢ ᠮᠡᠳᠡᠬᠡ"
             containerClassName="max-h-[200px] flex flex-col gap-1 items-center justify-between border-0 rounded-none border-r border-[#E3E3E3] p-2"
             button={
               <button

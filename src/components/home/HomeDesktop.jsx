@@ -113,7 +113,7 @@ export default function HomeDesktop() {
       <div className="h-full p-4">
         <div className="h-full flex gap-10">
           <SectionTitle
-            title="ᠰᠡᢉᠦᠯ ᠦ᠋ᠨ ᠦᠶ᠎ᠡ ᠶ᠋ᠢᠨ ᢈᠦᠮᠦᠨ ᠦ᠋ ᠡᠷᢈᠡ ᠶ᠋ᠢᠨ ᠲᠠᠯᠠᠭᠠᠷᢈᠢ ᠮᠡᠳᠡᢉᠡ"
+            title="ᠰᠡᢉᠦᠯ ᠦᠨ ᠦᠶᠡ ᠢᠶᠨ ᠬᠦᠮᠤᠨ ᠦ ᠡᠷᠬᠡ ᠢᠶᠨ ᠲᠠᠯᠠᠭᠠᠷᠬᠢ ᠮᠡᠳᠡᠬᠡ"
             containerClassName="h-full flex flex-col items-center justify-between border border-[#E3E3E3] rounded-xl p-8"
             button={
               <Button

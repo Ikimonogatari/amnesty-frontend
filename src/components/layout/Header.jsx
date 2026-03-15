@@ -22,69 +22,69 @@ export default function Header() {
   // Menu items for the 2x3 grid - exact old web order
   const menuItems = [
     {
-      text: "ᠪᠢᠳᠨᠢ ᠲᠤᠬᠠᠢ",
+      text: "ᠪᠢᠳᠡᠨ ᠦ ᠲᠤᠬᠠᠢ",
       link: "/about",
       hasDropdown: true,
       dropdownItems: [
-        { text: "ᠪᠠᠶᠢᠭᠤᠯᠤᠯᠭ᠎ᠠ ᠶᠢᠨ ᠪᠦᠲᠦᠬ", link: "/about/1" },
-        { text: "ᠲᠠᠢᠯᠠᠨ", link: "/about/3" },
-        { text: "ᠲᠦᠭᠡᠮᠡᠯ ᠠᠰᠠᠭᠤᠯᠲᠠ ᠬᠠᠷᠢᠭᠤᠯᠲᠠ", link: "/faq" },
-        { text: "ᠮᠦᠢ ᠲᠦᠦᠬᠡᠨ ᠲᠣᠪᠴᠢᠶ᠎ᠠ", link: "/about/2" },
-        { text: "ᠶᠡᠷᠦᠨᠬᠢᠶ ᠴᠤᠤᠯᠭᠠᠨ", link: "/about/5" },
-        { text: "ᠬᠣᠯᠪᠣᠭ᠎ᠠ ᠪᠠᠷᠢᠬᠤ", link: "/contact" },
+        { text: "ᠪᠠᠶᠢᠭᠤᠯᠤᠯᠭᠠ ᠶ᠋ᠢᠨ ᠪᠦᠲᠦᠴᠡ", link: "/about/1" },
+        { text: "ᠲᠠᠶᠢᠯᠤᠨ", link: "/about/3" },
+        { text: "ᠲᠦᢉᠡᠮᠡᠯ ᠠᠰᠠᠭᠤᠯᠲᠠ ᠬᠠᠷᠢᠭᠤᠯᠲᠠ", link: "/faq" },
+        { text: "ᠮᠣᠩᠭᠣᠯ ᠤᠨ ᠡᠮᠨᠧᠰᠲ᠋ᠢ ᠢᠨ᠋ᠲ᠋ᠧᠷᠨᠧᠱᠨ᠋ᠨᠯ ᠤᠨ ᠲᠡᠦᠬᠡᠨ ᠲᠣᠪᠴᠢᠶᠠ", link: "/about/2" },
+        { text: "ᠶᠡᠷᠦᠩᠬᠡᠢ ᠴᠢᠭᠤᠯᠭᠠᠨ", link: "/about/5" },
+        { text: "ᠬᠣᠯᠪᠤᠭᠠ ᠪᠠᠷᠢᠬᠤ", link: "/contact" },
       ],
     },
     {
-      text: "ᠮᠡᠳᠡᠭᠡ ᠮᠡᠳᠡᠭᠡᠯᠡᠯ",
+      text: "ᠮᠡᠳᠡᠬᠡ᠂ ᠮᠡᠳᠡᢉᠡᠯᠡᠯ",
       link: "/news",
       hasDropdown: true,
       dropdownItems: [
-        { text: "ᠮᠡᠳᠡᠭᠡ", link: "/news" },
-        { text: "ᠮᠡᠳᠡᠭᠳᠡᠯ ᠪᠠᠶᠢᠷ ᠰᠤᠤᠷᠢ", link: "/news?type=statements" },
-        { text: "ᠰᠠᠢᠨ ᠮᠡᠳᠡᠭᠡ", link: "/news?type=good_news" },
+        { text: "ᠮᠡᠳᠡᠬᠡ", link: "/news" },
+        { text: "ᠮᠡᠳᠡᢉᠳᠡᠯ ᠪᠠᠶᠢᠷᠢ ᠰᠠᠭᠤᠷᠢ", link: "/news?type=statements" },
+        { text: "ᠰᠠᠶᠢᠨ ᠮᠡᠳᠡᠬᠡ", link: "/news?type=good_news" },
       ],
     },
-    { text: "ᠬᠠᠮᠫᠠᠨᠢᠲ ᠠᠵᠢᠯ", link: "/campaign" },
+    { text: "ᠻᠠᠮᠫᠠᠨᠢᠲᠤ ᠠᠵᠢᠯ", link: "/campaign" },
     {
-      text: "ᠡᠷᢈᠡ ᠪᠡᠨ ᠮᠡᠳᠡᠶ᠎ᠡ",
+      text: "ᠡᠷᠬᠡ ᠪᠡᠨ ᠮᠡᠳᠡᠶᠡ",
       link: "/knowrights",
       hasDropdown: true,
       dropdownItems: [
         { text: "ᠰᠤᠷᠭᠠᠯᠲᠠ", link: "/lessons" },
-        { text: "ᠴᠠᠬᠢᠮ ᠨᠣᠮ ᠤᠨ ᠰᠠᠨ", link: "/library" },
-        { text: "ᠫᠣᠳᠺᠠᠰᠲ", link: "/podcasts" },
+        { text: "ᠴᠠᠬᠢᠮ ᠨᠣᠮ ᠤᠨ ᠰᠠᠩ", link: "/library" },
+        { text: "ᠫᠣᠳ᠋ᠻᠠᠰᠲ", link: "/podcasts" },
         { text: "ᠴᠠᠬᠢᠮ ᠰᠤᠷᠭᠠᠯᠲᠠ", link: "/online-lessons" },
-        { text: "ᠺᠢᠳᠧᠣ", link: "/videos" },
+        { text: "ᠸᠢᠳᠧᠤ᠋", link: "/videos" },
       ],
     },
     {
-      text: "ᠲᠠᠨᠢ ᠣᠷᠣᠯᠴᠣᠭ᠎ᠠ",
+      text: "ᠲᠠᠨ ᠦ ᠣᠷᠤᠯᠴᠠᠭᠠ",
       link: "/participation",
       hasDropdown: true,
       dropdownItems: [
         {
-          text: "ᠣᠯᠠᠨ ᠨᠢᠶᠲᠡ ᠶᠢᠨ ᠠᠷᠭ᠎ᠠ ᠬᠡᠮᠵᠢᠶ᠎ᠡ",
+          text: "ᠣᠯᠠᠨ ᠨᠡᠶᠢᠲᠡ ᠶ᠋ᠢᠨ ᠠᠷᠭᠠ ᠬᠡᠮᠵᠢᠶᠡ",
           link: "/participation/events",
         },
         {
-          text: "ᠰᠠᠢᠨ ᠳᠤᠷᠤᠨ ᠪᠣᠯᠣᠨ ᠳᠠᠳᠯᠠᠭ᠎ᠠ ᠶᠢᠨ ᠠᠵᠢᠯ",
+          text: "ᠰᠠᠶᠢᠨ ᠳᠤᠷᠠ ᠶ᠋ᠢᠨ ᠪᠣᠯᠤᠨ ᠳᠠᠳᠤᠯᠭᠠ ᠶ᠋ᠢᠨ ᠠᠵᠢᠯ",
           link: "/participation/volunteer",
         },
         {
-          text: "ᠡᠷᠬᠡ ᠶᠢᠨ ᠲᠦᠯᠦᠭᠡ ᠪᠢᠴᠢᠴᠡᠭᠡᠶ᠎ᠡ",
+          text: "ᠡᠷᠬᠡ ᠢᠶᠨ ᠢᠶᠡᠨ ᠲᠥᠯᠦᠬᠡ ᠪᠢᠴᠢᠴᠡᢉᠡᠶᠡ",
           link: "/campaign/writeforrights",
         },
         {
-          text: "ᠬᠦᠮᠦᠨ ᠦ ᠡᠷᠬᠡ ᠶᠢᠨ ᠲᠦᠯᠦᠭᠡ ᠵᠠᠯᠠᠭᠤᠴᠤᠳ",
+          text: "ᠬᠦᠮᠦᠨ ᠦ ᠡᠷᠬᠡ ᠶ᠋ᠢᠨ ᠲᠥᠯᠦᠬᠡ ᠵᠠᠯᠠᠭᠤᠴᠤᠳ",
           link: "/participation/youthhumanrights",
         },
         {
-          text: "ᠬᠦᠮᠦᠨ ᠦ ᠡᠷᠬᠡ ᠶᠢᠨ ᠨᠢᠳᠦᠨ",
+          text: "ᠬᠦᠮᠤᠨ ᠦ ᠡᠷᠬᠡ ᠶ᠋ᠢᠨ ᠨᠢᠳᠦ",
           link: "/participation/humanrighteye",
         },
       ],
     },
-    { text: "ᠭᠢᠰᠦᠨ ᠴᠢᠯᠡᠯ", link: "/member" },
+    { text: "ᢉᠡᠰᠢᢉᠦᠨᠴᠢᠯᠡᠯ", link: "/member" },
   ];
 
   return (
