@@ -80,7 +80,7 @@ export default function StructureManagersDesktop() {
   ];
 
   return (
-    <div className="h-full hidden sm:flex flex-row gap-20 overflow-x-auto w-full sm:h-screen sm:overflow-y-hidden">
+    <div className="h-screen hidden sm:flex flex-row gap-20 overflow-x-auto overflow-y-hidden w-full">
       <StaticHeader
         image="/mng/images/aboutSub1/managers/header-img.png"
         alt="Managers Page Header"
@@ -88,8 +88,8 @@ export default function StructureManagersDesktop() {
         title="ᠤᠳᠤᠷᠢᠳᠠᠬᠤ ᠵᠥᠪᠯᠥᠯ"
       />
 
-      <div className="flex gap-12 p-4 h-full">
-        <div className="flex gap-10">
+      <div className="flex gap-12 p-4" style={{ height: "100vh" }}>
+        <div className="flex gap-10 flex-shrink-0">
           <h2
             className="text-[10px] sm:text-2xl font-bold"
             style={{
@@ -111,11 +111,12 @@ export default function StructureManagersDesktop() {
         </div>
 
         {/* Managers Section */}
-        <div className="flex flex-row gap-8 justify-between items-center w-full h-full ">
+        <div className="flex flex-row gap-8 items-center">
           {managers.map((manager, index) => (
             <div
               key={manager.id}
-              className={`max-h-screen flex flex-row gap-8 items-center pr-8 border-r-2 border-dashed border-gray-300 h-full`}
+              className="flex flex-row gap-8 items-center pr-8 border-r-2 border-dashed border-gray-300 flex-shrink-0"
+              style={{ height: "calc(100vh - 2rem)" }}
             >
               {/* Manager Image and Info */}
               <div className="flex flex-col items-center flex-shrink-0">
@@ -147,16 +148,15 @@ export default function StructureManagersDesktop() {
               </div>
 
               {/* Manager Description */}
-              <div className="max-h-[500px] flex-shrink-0">
-                <p
-                  className="font-semibold text-sm leading-relaxed break-words"
-                  style={{
-                    writingMode: "vertical-lr",
-                  }}
-                >
-                  {manager.description}
-                </p>
-              </div>
+              <p
+                className="font-semibold text-sm leading-relaxed break-words flex-shrink-0 overflow-hidden"
+                style={{
+                  writingMode: "vertical-lr",
+                  height: "min(500px, calc(100vh - 4rem))",
+                }}
+              >
+                {manager.description}
+              </p>
             </div>
           ))}
         </div>
