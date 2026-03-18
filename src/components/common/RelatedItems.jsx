@@ -24,9 +24,12 @@ export default function RelatedItems({
     <div className="h-full flex gap-4 w-auto">
       <div className="h-full flex flex-col items-center justify-center">
         <span
-          className="w-full text-xl font-bold rounded-xl p-4 text-black bg-white border border-[#E3E3E3] text-center"
+          className="font-mongolian text-xl font-bold rounded-xl p-4 text-black bg-white border border-[#E3E3E3] text-center"
           style={{
             writingMode: "vertical-lr",
+            WebkitWritingMode: "vertical-lr",
+            minWidth: "max-content",
+            whiteSpace: "nowrap",
             transform: "translateZ(0)",
             WebkitBackfaceVisibility: "hidden",
             backfaceVisibility: "hidden",
@@ -43,9 +46,11 @@ export default function RelatedItems({
             className="flex space-x-3 cursor-pointer hover:opacity-80 transition-opacity h-1/3"
           >
             <h3
-              className="w-10 text-xs flex-shrink-0 text-center"
+              className="font-mongolian text-xs flex-shrink-0 text-center"
               style={{
                 writingMode: "vertical-lr",
+                WebkitWritingMode: "vertical-lr",
+                minWidth: "max-content",
                 transform: "translateZ(0)",
                 WebkitBackfaceVisibility: "hidden",
                 backfaceVisibility: "hidden",
