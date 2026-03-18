@@ -129,9 +129,10 @@ export default function PodcastDetail() {
                 ᠲᠠᠢᠯᠪᠤᠷᠢ
               </h2>
               <div
-                className="text-base text-gray-800"
+                className="text-base text-gray-800 prose prose-lg"
                 style={{
                   writingMode: "vertical-lr",
+                  fontFamily: '"MongolianScript"!important',
                 }}
                 dangerouslySetInnerHTML={{
                   __html: podcast.description,
@@ -326,9 +327,10 @@ export default function PodcastDetail() {
               ᠲᠠᠢᠯᠪᠤᠷᠢ
             </h2>
             <div
-              className="text-lg text-gray-800 max-w-[600px]"
+              className="text-lg text-gray-800 max-w-[600px] prose prose-lg"
               style={{
                 writingMode: "vertical-lr",
+                fontFamily: '"MongolianScript"!important',
               }}
               dangerouslySetInnerHTML={{
                 __html: podcast.description,
